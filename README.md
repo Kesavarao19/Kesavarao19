@@ -81,20 +81,4 @@ A Graph RAG project designed to extract entities and relationships from HR polic
 
 ---
 
-## 📈 GitHub Statistics
-
-
-
-
-
----
-
-## 🔗 Connect With Me
-
-
-\
-
-
----
-
 ⭐ Always learning, building, and exploring the possibilities of Artificial Intelligence.
